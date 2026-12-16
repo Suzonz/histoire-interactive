@@ -25,7 +25,7 @@ while (true) {
                     story = prompt("Vous vous approchez pour aider la vieille femme. Elle est charmante, elle vous offre même un bonbon  ")
 
                     choice = prompt("(1) Vous décidez de manger le bonbon / (2) Vous le mettez dans votre poche  ")
-                    while (choice != 1 || choice != 2) {
+                    while (choice != 1 && choice != 2) {
                         if (story == "stop") {
                             break
                         }
@@ -40,7 +40,7 @@ while (true) {
                                 story = prompt("Votre bras vous démange ")
 
                                 choice = prompt("(1) Vous essuyez vaguement votre bras et vous rincez la bouche avant de finir votre journée devant la console. / (2) Vous décidez de prendre une douche et de vous lavez les dents  ")
-                                while (choice != 1 || choice != 2) {
+                                while (choice != 1 && choice != 2) {
                                     if (story == "stop") {
                                         break
                                     }
@@ -55,7 +55,7 @@ while (true) {
                                             story = prompt("Vous êtes face à un chat ")
 
                                             choice = prompt("(1) Vous le fixez du regard / (2) Vous lui donnez un coup de pied  ")
-                                            while (choice != 1 || choice != 2) {
+                                            while (choice != 1 && choice != 2) {
                                                 if (story == "stop") {
                                                     break
                                                 }
@@ -67,7 +67,7 @@ while (true) {
                                                         story = prompt("Sur l'affiche, vous reconnaissez la vieille femme que vous avez aidé plus tôt ")
 
                                                         choice = prompt("(1) Vous jetez le papier et vous cacher dans votre lit / (2) Vous décidez d'aller vous cette Chat-mane  ")
-                                                        while (choice != 1 || choice != 2) {
+                                                        while (choice != 1 && choice != 2) {
                                                             if (story == "stop") {
                                                                 break
                                                             }
@@ -85,7 +85,7 @@ while (true) {
                                                                     story = prompt("D'un seul coup, vous ne voyez plus rien ")
 
                                                                     choice = prompt("(1) Vous décidez d'allumer les phares de votre voiture / (2) Vous restez dans le noir  ")
-                                                                    while (choice != 1 || choice != 2) {
+                                                                    while (choice != 1 && choice != 2) {
                                                                         if (story == "stop") {
                                                                             break
                                                                         }
@@ -97,7 +97,7 @@ while (true) {
                                                                                 story = prompt("Lorsque vous arrivez à l'adresse du prospectus, vous découvrez un immense château ")
 
                                                                                 choice = prompt("(1) Vous allez frapper à la porte / (2) Vous faite le tour pour observer  ")
-                                                                                while (choice != 1 || choice != 2) {
+                                                                                while (choice != 1 && choice != 2) {
                                                                                     if (story == "stop") {
                                                                                         break
                                                                                     }
@@ -115,7 +115,7 @@ while (true) {
                                                                                             story = prompt("Donner le bonbon ?  ")
 
                                                                                             choice = prompt("(1) Oui / (2) Non  ")
-                                                                                            while (choice != 1 || choice != 2) {
+                                                                                            while (choice != 1 && choice != 2) {
                                                                                                 if (story == "stop") {
                                                                                                     break
                                                                                                 }
@@ -262,7 +262,7 @@ while (true) {
                                                         story = prompt("Sur l'affiche, vous reconnaissez la vieille femme que vous avez aidé plus tôt ")
 
                                                         choice = prompt("(1) Vous jetez le papier et vous cacher dans votre lit / (2) Vous décidez d'aller vous cette Chat-mane  ")
-                                                        while (choice != 1 || choice != 2) {
+                                                        while (choice != 1 && choice != 2) {
                                                             if (story == "stop") {
                                                                 if (choice == 2) {
                                                                     story = prompt("Vous regardez le papier ")
@@ -277,7 +277,7 @@ while (true) {
                                                                     story = prompt("D'un seul coup, vous ne voyez plus rien.  ")
 
                                                                     choice = prompt("(1) Vous décidez d'allumer les phares de votre voiture / (2) Vous restez dans le noir  ")
-                                                                    while (choice != 1 || choice != 2) {
+                                                                    while (choice != 1 && choice != 2) {
                                                                         if (story == "stop") {
                                                                             if (choice == 1) {
                                                                                 story = prompt("Vous allumez les feux de croisement ")
@@ -286,7 +286,7 @@ while (true) {
                                                                                 story = prompt("Lorsque vous arrivez à l'adresse du prospectus, vous découvrez un immense château ")
 
                                                                                 choice = prompt("(1) Vous allez frapper à la porte / (2) Vous faite le tour pour observer  ")
-                                                                                while (choice != 1 || choice != 2) {
+                                                                                while (choice != 1 && choice != 2) {
                                                                                     if (story == "stop") {
                                                                                         if (choice == 1) {
                                                                                             story = prompt("Un garde ouvre une petite trappe sur la porte ")
@@ -301,7 +301,7 @@ while (true) {
                                                                                             story = prompt("Donner le bonbon ?  ")
 
                                                                                             choice = prompt("(1) Oui / (2) Non  ")
-                                                                                            while (choice != 1 || choice != 2) {
+                                                                                            while (choice != 1 && choice != 2) {
                                                                                                 if (story == "stop") {
                                                                                                     if (choice == 1) {
                                                                                                         story = prompt("Vous avez déjà mangé le bonbon ! ")
@@ -468,7 +468,7 @@ while (true) {
                                 story = prompt("Ils sont nombreux.. ")
 
                                 choice = prompt("(1) Courir / (2) Confronter les yeux  ")
-                                while (choice != 1 || choice != 2) {
+                                while (choice != 1 && choice != 2) {
                                     if (story == "stop") {
                                         break
                                     }
@@ -483,7 +483,7 @@ while (true) {
                                             story = prompt("Ils vous demandent de les suivre ")
 
                                             choice = prompt("(1) Vous suivez les chats / (2) Vous sortez de la forêt  ")
-                                            while (choice != 1 || choice != 2) {
+                                            while (choice != 1 && choice != 2) {
                                                 if (story == "stop") {
                                                     break
                                                 }
@@ -493,7 +493,7 @@ while (true) {
                                                         story = prompt("En suivant les chats, vous découvrez un immense château ")
 
                                                         choice = prompt("(1) Vous allez frapper à la porte / (2) Vous faite le tour pour observer  ")
-                                                        while (choice != 1 || choice != 2) {
+                                                        while (choice != 1 && choice != 2) {
                                                             if (story == "stop") {
                                                                 break
                                                             }
@@ -511,7 +511,7 @@ while (true) {
                                                                     story = prompt("Donner le bonbon ?  ")
 
                                                                     choice = prompt("(1) Oui / (2) Non  ")
-                                                                    while (choice != 1 || choice != 2) {
+                                                                    while (choice != 1 && choice != 2) {
                                                                         if (story == "stop") {
                                                                             break
                                                                         }
@@ -655,7 +655,7 @@ while (true) {
                     story = prompt("La mère essaie d'atteindre un article en hauteur ")
 
                     choice = prompt("(1) Vous l'aidez / (2) Vous continuez vos achats  ")
-                    while (choice != 1 || choice != 2) {
+                    while (choice != 1 && choice != 2) {
                         if (story == "stop") {
                             break
                         }
@@ -701,7 +701,7 @@ while (true) {
                     story = prompt("Il est 15h, vous commandez :  ")
 
                     choice = prompt("(1) Une bière pression, il n'y a pas d'heure pour une bière bien fraiche ! / (2) Un jus de fruit, votre rival est présent et vous voulez toutes les chances de gagner  ")
-                    while (choice != 1 || choice != 2) {
+                    while (choice != 1 && choice != 2) {
                         if (story == "stop") {
                             break
                         }
@@ -711,7 +711,7 @@ while (true) {
                                 story = prompt("Vous leur commandez :  ")
 
                                 choice = prompt("(1) Comme vous, une bière / (2) Un jus de fruit, certains n'ont pas envie d'alcool  ")
-                                while (choice != 1 || choice != 2) {
+                                while (choice != 1 && choice != 2) {
                                     if (story == "stop") {
                                         break
                                     }
@@ -752,10 +752,10 @@ while (true) {
                             } else if (choice == 2) {
                                 story = prompt("Il est encore tôt, vous commandez du jus ")
                                 story = prompt("Vous proposez à vos amis de leur offrir un verre ")
-                                story = prompt("Vous leur commandé :  ")
+                                story = prompt("Vous leur commandez :  ")
 
                                 choice = prompt("(1) Un jus, comme vous / (2) Une bière, après tout il n'y a pas d'heure pour une bière bien fraiche  ")
-                                while (choice != 1 || choice != 2) {
+                                while (choice != 1 && choice != 2) {
                                     if (story == "stop") {
                                         break
                                     }
@@ -833,7 +833,7 @@ while (true) {
 
 
         choice = prompt("(1) Vous décidez d'allumer les phares de votre voiture / (2) Vous restez dans le noir  ")
-        while (choice != 1 || choice != 2) {
+        while (choice != 1 && choice != 2) {
             if (story == "stop") {
                 break
             }
@@ -845,7 +845,7 @@ while (true) {
                     story = prompt("Lorsque vous arrivez à l'adresse du prospectus, vous découvrez un immense château ")
 
                     choice = prompt("(1) Vous allez frapper à la porte / (2) Vous faite le tour pour observer  ")
-                    while (choice != 1 || choice != 2) {
+                    while (choice != 1 && choice != 2) {
                         if (story == "stop") {
                             break
                         }
@@ -863,7 +863,7 @@ while (true) {
                                 story = prompt("Vous n'avez rien à lui proposer ")
 
                                 choice = prompt("(1) Retourner à la voiture pour fouiller / (2) Supplier le garde  ")
-                                while (choice != 1 || choice != 2) {
+                                while (choice != 1 && choice != 2) {
                                     if (story == "stop") {
                                         break
                                     }
